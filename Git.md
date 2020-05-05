@@ -39,3 +39,11 @@ git clone git@github.com:自分のGitHubアカウント名/assessment.git
 リポジトリとなっているディレクトリ内で以下のコマンドを実行することで、最新の変更を受け取ることができます。
 
 git pull origin gh-pages
+
+
+git config --global user.email ここに自分のアドレス
+git config --global user.name ここに自分の名前
+
+git commit -m ""
+
+git push origin master
