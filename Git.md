@@ -56,3 +56,5 @@ git commit -m ""
 git remote add origin git@github.com:******
 
 git push -u origin master
+
+git checkout develop
