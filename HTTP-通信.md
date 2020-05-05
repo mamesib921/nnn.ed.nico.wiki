@@ -35,3 +35,6 @@ line aad 27 `config.vm.network "forwarded_port", guest: 8000, host: 8000`
 `cd ~/workspace/httpd`
 `python3 -m http.server 8000`
 
+管理者として起動した PowerShell へ、以下を入力します。
+`cd ~\vagrant\ubuntu64_18`
+`vagrant reload --provision`
