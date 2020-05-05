@@ -34,3 +34,4 @@ Settings
 「 SSH and GPG keys 」
 あなたの Linux ログインユーザー名（ubuntu や vagrant など）と、マシン名（ubuntu-bionic や vagrant など）を組み合わせて、わかりやすい名前をつけましょう。
 
+git clone git@github.com:自分のGitHubアカウント名/assessment.git
