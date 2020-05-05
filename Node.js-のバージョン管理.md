@@ -25,7 +25,22 @@ REPL (レプル) とは Read-Eval-Print Loop（リード・イーバル・プリ
 REPL は、 Ctrl + c を二度押すことで終了できます。
 
 
-mkdir workspace/my-first-node-js
-cd workspace/my-first-node-js
-touch app.js
+`mkdir workspace/my-first-node-js`
 
+`cd workspace/my-first-node-js`
+
+`touch app.js`
+
+`'use strict';`
+
+`const number = process.argv[2] || 0;`
+
+`let sum = 0;`
+
+`for (let i = 1; i <= number; i++) {`
+
+  `sum = sum + i;`
+
+`}`
+
+`console.log(sum);`
