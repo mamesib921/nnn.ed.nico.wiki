@@ -47,3 +47,12 @@ git config --global user.name ここに自分の名前
 git commit -m ""
 
 git push origin master
+
+
+git init
+
+git commit -m ""
+
+git remote add origin git@github.com:******
+
+git push -u origin master
