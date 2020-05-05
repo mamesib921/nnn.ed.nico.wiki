@@ -15,6 +15,7 @@ Web サイトなどで流出してはいけないパスワード情報や、個�
  tmux を起動して Ctrl + b → c でウィンドウを作成し 1 番ウィンドウ
 
 `cd ~/workspace/httpd`
+
 `python3 -m http.server 8000`
 
 このコマンドは、Ubuntu に標準でインストールされている Python （パイソン）というプログラミング言語の機能を使い、http のサーバーをカレントディレクトリ . のファイルを使って 8000 番ポートで立ち上げるという意味になります。
@@ -33,6 +34,7 @@ line aad 27 `config.vm.network "forwarded_port", guest: 8000, host: 8000`
 この設定は仮想化された Ubuntu のポートへの通信を、実際に使っている Windows や Mac のポートに転送する設定で、 ポートフォワードと呼ばれています。
 
 `cd ~/workspace/httpd`
+
 `python3 -m http.server 8000`
 
 管理者として起動した PowerShell へ、以下を入力します。
@@ -40,3 +42,5 @@ line aad 27 `config.vm.network "forwarded_port", guest: 8000, host: 8000`
 `cd ~\vagrant\ubuntu64_18`
 
 `vagrant reload --provision`
+
+` ps -fA | grep python`
