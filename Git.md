@@ -58,3 +58,5 @@ git remote add origin git@github.com:******
 git push -u origin master
 
 git checkout develop
+
+git push git@github.com:mamesib921/node_vform.git
