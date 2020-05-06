@@ -1,4 +1,9 @@
+リポジトリの設定ファイル
+
+/etc/yum.repos.d/
+
 リポジトリの追加
+
 $ yum localinstall http://dev.mysql.com/get/mysql57-community-release-el7-7.noarch.rpm
 
 
